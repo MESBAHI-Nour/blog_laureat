@@ -46,7 +46,7 @@ style: |
 # Blog des Lauréats
 ### Présentation Générale du Projet
 
-- **Apprenant** : Mesbahi Nour
+- **Apprenant** : DMB101
 - **Encadrant** : ESSARRAJ Fouad
 - **Établissement** : Solicode Tanger
 - **Domaine** : Développement Web
@@ -66,7 +66,7 @@ style: |
 5. Définition du problème
 6. Idéation
 7.  Diagramme de cas d’utilisation
-8.  Conception
+8.  Stack technique
 9.  Maquettes
 10. Réalisation
 11. Interfaces
@@ -168,11 +168,11 @@ contenu ici.
 <!-- _class: blank -->
 <!-- _paginate: false -->
 
-# Conception
+# Stack technique
 
 ---
 
-# Conception
+# Stack technique
 
 contenu ici.
 
