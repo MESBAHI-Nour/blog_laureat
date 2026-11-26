@@ -3,7 +3,6 @@ marp: true
 theme: default
 paginate: true
 header: "Solicode N3 - Projet Imitation : Blog des lauréats"
-footer: "Encadrant : ESSARRAJ Fouad | Solicode Tanger"
 style: |
   section {
     font-family: Arial, sans-serif;
@@ -43,15 +42,14 @@ style: |
 ---
 
 <!-- _class: lead -->
+![Logo OFPPT](images/ofppt-logo.png) ![Logo SoliCode](images/solicode-logo.png)
+
 # Blog des Lauréats
 ### Présentation Générale du Projet
 
 - **Apprenant** : DMB101
 - **Encadrant** : ESSARRAJ Fouad
 - **Établissement** : Solicode Tanger
-- **Domaine** : Développement Web
-- **Compétence** : Développer une application web complète
-- **Date** : 2026-11-20
 
 --- 
 
@@ -62,15 +60,16 @@ style: |
 1. Introduction
 2. Contexte du projet
 3. Méthodologie de travail
-4.  Empathie
-5. Définition du problème
-6. Idéation
-7.  Diagramme de cas d’utilisation
-8.  Stack technique
-9.  Maquettes
-10. Réalisation
-11. Interfaces
-12. Conclusion
+4. Planification
+5.  Empathie
+6. Définition du problème
+7. Idéation
+8.  Diagramme de cas d’utilisation
+9.  Stack technique
+10. Maquettes
+11. Réalisation
+12. Interfaces
+13. Conclusion
 
 ---
 
@@ -83,7 +82,7 @@ style: |
 
 # Introduction
 
-contenu ici.
+Le **Blog des Lauréats** est une plateforme web destinée à publier des articles, partager des expériences et découvrir les parcours des lauréats.
 
 ---
 
@@ -96,7 +95,17 @@ contenu ici.
 
 # Contexte du projet
 
-contenu ici.
+Le **Blog des Lauréats** doit répondre aux besoins de plusieurs profils : publier des articles, partager des expériences et consulter les parcours des lauréats.
+
+| Acteur | Rôle dans le projet |
+|:---|:---|
+| **Administrateur** | Gère les utilisateurs et le contenu du blog. |
+| **Lauréat** | Partage son parcours et rédige des articles. |
+| **Visiteur** | Consulte et recherche les articles publiés. |
+| **Formateur** | Consulte les contenus et oriente les apprenants vers des articles utiles. |
+| **Recruteur** | Découvre les profils et les réalisations des lauréats. |
+
+[Diagramme de contexte](diagramdecontext.mmd)
 
 ---
 
@@ -109,7 +118,29 @@ contenu ici.
 
 # Méthodologie de travail
 
-contenu ici.
+| Approche | Rôle dans le projet |
+|---|---|
+| **Design Thinking** | Comprendre les utilisateurs : empathie, problème, idéation |
+| **Scrum** | Organiser le travail en sprints, backlog priorisé |
+
+**Solution :** identifier les acteurs, comprendre besoins et difficultés, puis transformer les besoins en éléments priorisés.
+
+---
+
+<!-- _class: blank -->
+<!-- _paginate: false -->
+
+# Planification
+
+---
+
+# Planification
+
+| Phase | Contenu | Période |
+|---|---|---|
+| Sprint 0 | Empathie, problème, idéation, Product Backlog | 2 semaines |
+| Sprint 1 | [...] | [...] |
+| Sprint 2 | [...] | [...] |
 
 ---
 
@@ -122,7 +153,55 @@ contenu ici.
 
 # Empathie
 
-contenu ici.
+## Démarche — Comprendre les utilisateurs
+
+Les besoins ont été recueillis lors des interviews du **13/11/2026**.
+
+- Les besoins sont regroupés en profils types selon les attentes exprimées.
+- Les rôles exacts des personnes interviewées ne sont pas précisés dans le fichier.
+- Les profils Formateur et Recruteur sont des hypothèses à valider.
+
+<small>Source : fichier « persona.md », interviews réalisées le 13/11/2026.</small>
+
+---
+
+## Persona 1 — Le lecteur / visiteur
+
+**Profil :** une personne qui consulte le blog pour découvrir des articles et trouver rapidement des informations.
+
+| Objectifs | Besoins | Difficultés |
+|:---|:---|:---|
+| Découvrir des articles intéressants. | Articles courts, clairs et illustrés. | Trouver rapidement un article. |
+| Comprendre facilement le contenu. | Langage simple et classement par niveau. | Contenu mal organisé ou trop long. |
+| Retrouver des publications utiles. | Filtres, recommandations et historique. | Retrouver les anciennes publications. |
+
+**Attentes complémentaires :** navigation organisée, filtres par âge et nombre de vues, commentaires et mode sombre.
+
+<small>Profil construit à partir des besoins exprimés par Amzian Yasmine, Siham, Rajae, Mouad, Yasmine et Mariam.</small>
+
+---
+
+## Persona 2 — Le lauréat / contributeur
+
+**Profil :** un lauréat qui souhaite partager son expérience et gérer ses propres articles sur la plateforme.
+
+| Objectifs | Besoins | Difficultés à éviter |
+|:---|:---|:---|
+| Publier et gérer ses articles. | Gestion simple des articles et de leur structure. | Une interface compliquée. |
+| Présenter son parcours. | Profil personnel et profil de lauréat. | Informations difficiles à organiser. |
+| Donner envie de lire ses contenus. | Thèmes, images et mise en page claire. | Articles peu attractifs ou sans contexte. |
+
+**Attentes complémentaires :** conserver un historique et des références, et bénéficier d'une interface moderne et minimaliste.
+
+<small>Profil construit à partir des besoins exprimés par Zindine Hayani, Siham et Mestapha.</small>
+
+---
+
+## Persona complémentaire — Le formateur
+
+---
+
+## Persona complémentaire — Le recruteur
 
 ---
 
