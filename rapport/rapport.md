@@ -1,9 +1,5 @@
 # Rapport de Projet
 
-> Document consolidé généré automatiquement.
-
-> Date de génération : 2026-11-19
-
 ---
 
 1 : Remerciement
