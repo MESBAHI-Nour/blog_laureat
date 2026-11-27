@@ -48,7 +48,7 @@ style: |
 ### Présentation Générale du Projet
 
 - **Apprenant** : DMB101
-- **Encadrant** : ESSARRAJ Fouad
+- **Encadrant** : ES-SARRAJ Fouad
 - **Établissement** : Solicode Tanger
 
 --- 
@@ -57,10 +57,10 @@ style: |
 
 # Plan
   
-1. Introduction
-2. Contexte du projet
-3. Méthodologie de travail
-4. Analyse des besoins
+1.  Introduction
+2.  Contexte du projet
+3.  Méthodologie et planification
+4.  Analyse des besoins
 5. Conception
 6. Stack technique
 7. Réalisation et interfaces
