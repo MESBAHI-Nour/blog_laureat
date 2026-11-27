@@ -48,7 +48,7 @@ style: |
 ### Présentation Générale du Projet
 
 - **Apprenant** : DMB101
-- **Encadrant** : ESSARRAJ Fouad
+- **Encadrant** : ES-SARRAJ Fouad
 - **Établissement** : Solicode Tanger
 
 --- 
@@ -57,19 +57,14 @@ style: |
 
 # Plan
   
-1. Introduction
-2. Contexte du projet
-3. Méthodologie de travail
-4. Planification
-5.  Empathie
-6. Définition du problème
-7. Idéation
-8.  Diagramme de cas d’utilisation
-9.  Stack technique
-10. Maquettes
-11. Réalisation
-12. Interfaces
-13. Conclusion
+1.  Introduction
+2.  Contexte du projet
+3.  Méthodologie et planification
+4.  Analyse des besoins
+5. Conception
+6. Stack technique
+7. Réalisation et interfaces
+8. Conclusion
 
 ---
 
