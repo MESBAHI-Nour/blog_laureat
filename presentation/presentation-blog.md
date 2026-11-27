@@ -42,6 +42,13 @@ style: |
 ---
 
 <!-- _class: lead -->
+<style>
+img[alt="Logo OFPPT"] {
+  width: 150px;
+  height: auto;
+}
+</style>
+
 ![Logo OFPPT](images/ofppt-logo.png) ![Logo SoliCode](images/solicode-logo.png)
 
 # Blog des Lauréats
