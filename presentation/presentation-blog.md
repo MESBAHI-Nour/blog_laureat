@@ -2,7 +2,7 @@
 marp: true
 theme: default
 paginate: true
-header: "Solicode N3 - Projet Imitation : Blog des lauréats"
+
 style: |
   section {
     font-family: Arial, sans-serif;
@@ -60,16 +60,11 @@ style: |
 1. Introduction
 2. Contexte du projet
 3. Méthodologie de travail
-4. Planification
-5.  Empathie
-6. Définition du problème
-7. Idéation
-8.  Diagramme de cas d’utilisation
-9.  Stack technique
-10. Maquettes
-11. Réalisation
-12. Interfaces
-13. Conclusion
+4. Analyse des besoins
+5. Conception
+6. Stack technique
+7. Réalisation et interfaces
+8. Conclusion
 
 ---
 
@@ -165,39 +160,51 @@ Les besoins ont été recueillis lors des interviews du **13/11/2026**.
 
 ---
 
-## Persona 1 — Le lecteur / visiteur
+<!-- _class: blank -->
+<!-- _paginate: false -->
 
-**Profil :** une personne qui consulte le blog pour découvrir des articles et trouver rapidement des informations.
-
-| Objectifs | Besoins | Difficultés |
-|:---|:---|:---|
-| Découvrir des articles intéressants. | Articles courts, clairs et illustrés. | Trouver rapidement un article. |
-| Comprendre facilement le contenu. | Langage simple et classement par niveau. | Contenu mal organisé ou trop long. |
-| Retrouver des publications utiles. | Filtres, recommandations et historique. | Retrouver les anciennes publications. |
-
-**Attentes complémentaires :** navigation organisée, filtres par âge et nombre de vues, commentaires et mode sombre.
-
-<small>Profil construit à partir des besoins exprimés par Amzian Yasmine, Siham, Rajae, Mouad, Yasmine et Mariam.</small>
+# Persona visiteur
 
 ---
 
-## Persona 2 — Le lauréat / contributeur
+![center w:950px](images/Persona-visiteur.png)
 
-**Profil :** un lauréat qui souhaite partager son expérience et gérer ses propres articles sur la plateforme.
-
-| Objectifs | Besoins | Difficultés à éviter |
-|:---|:---|:---|
-| Publier et gérer ses articles. | Gestion simple des articles et de leur structure. | Une interface compliquée. |
-| Présenter son parcours. | Profil personnel et profil de lauréat. | Informations difficiles à organiser. |
-| Donner envie de lire ses contenus. | Thèmes, images et mise en page claire. | Articles peu attractifs ou sans contexte. |
-
-**Attentes complémentaires :** conserver un historique et des références, et bénéficier d'une interface moderne et minimaliste.
-
-<small>Profil construit à partir des besoins exprimés par Zindine Hayani, Siham et Mestapha.</small>
+<style>
+img[alt~="center"] {
+  display: block;
+  margin: 10px auto;
+}
+</style>
 
 ---
 
-## Persona complémentaire — Le formateur
+<!-- _class: blank -->
+<!-- _paginate: false -->
+
+# Persona Le lauréat
+
+---
+
+![center w:950px](images/persona-laureat.png)
+
+<style>
+img[alt~="center"] {
+  display: block;
+  margin: 10px auto;
+}
+</style>
+
+---
+
+<!-- _class: blank -->
+<!-- _paginate: false -->
+
+# Persona Formateur
+
+---
+
+![persona formateur](images/persona-formateur.png)
+
 
 ---
 
