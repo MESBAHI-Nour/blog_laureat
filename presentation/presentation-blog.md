@@ -251,9 +251,8 @@ Il représente les interactions entre les acteurs et les fonctionnalités du sys
 
 1. **Espace public :** consultation des articles et des profils.
 2. **Espace lauréat :** gestion du profil, du portfolio et des articles.
-3. **Espace recruteur :** annuaire et filtres de recherche.
-4. **Espace formateur :** suivi du parcours des lauréats.
-5. **Espace administration :** validation des comptes et des portfolios, modération.
+3. **Espace formateur :** suivi du parcours des lauréats.
+4. **Espace administration :** validation des comptes et des portfolios, modération.
 
 
 ---
@@ -280,7 +279,7 @@ Les maquettes permettent de visualiser l'organisation des pages avant leur inté
 - Garantir la cohérence entre les pages.
 - Améliorer l'expérience utilisateur.
 
-![Maquette de la plateforme](images/maquette.png)
+[Maquette de la plateforme](../maquette/index.html)
 
 ---
 
