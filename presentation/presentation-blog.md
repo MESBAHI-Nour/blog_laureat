@@ -141,7 +141,7 @@ La phase d'empathie consiste à comprendre les attentes, les motivations et les 
 
 ---
 
-<!-- _class: persona -->
+<!-- _class: Persona -->
 
 # Persona : l'apprenant / visiteur
 
@@ -261,12 +261,12 @@ Il représente les interactions entre les acteurs et les fonctionnalités du sys
 
 # 8. Stack technique
 
-| Couche | Technologie | Utilisation |
-|:---|:---|:---|
-| Front-end | Gabarits Blade responsives, HTML5, CSS3/Tailwind, JavaScript. | Interface utilisateur |
-| Back-end | Laravel 13 | Logique métier |
-| Base de données | MySQL | Stockage des données |
-| Outils | Git et GitHub CLI | Développement et collaboration |
+| Couche | Technologie | 
+|:---|:---|
+| Front-end | Gabarits Blade responsives, HTML5, CSS3/Tailwind, JavaScript. |
+| Back-end | Laravel 13 |
+| Base de données | MySQL |
+| Outils | Git et GitHub CLI |
 
 
 ---
