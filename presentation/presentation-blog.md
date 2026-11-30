@@ -168,14 +168,6 @@ La phase d'empathie consiste à comprendre les attentes, les motivations et les 
 
 <!-- _class: persona -->
 
-# Persona : le recruteur (hypothèse)
-
-![Persona recruteur](images/persona/persona-recruteur.png)
-
----
-
-<!-- _class: persona -->
-
 # Persona : l'administrateur
 
 ![Persona administrateur](images/persona/persona-admin.png)
@@ -231,7 +223,6 @@ Il représente les interactions entre les acteurs et les fonctionnalités du sys
 
 
 [Diagramme de cas d'utilisation](diagrammes/diagramdecasusage.mmd)
-<small>À compléter avec le diagramme UML définitif.</small>
 
 ---
 
@@ -243,7 +234,6 @@ Il représente les interactions entre les acteurs et les fonctionnalités du sys
 4. **Espace formateur :** suivi du parcours des lauréats.
 5. **Espace administration :** validation des comptes et des portfolios, modération.
 
-<small>Architecture proposée, à confirmer selon les fonctionnalités réellement développées.</small>
 
 ---
 
@@ -253,10 +243,10 @@ Il représente les interactions entre les acteurs et les fonctionnalités du sys
 
 | Couche | Technologie | Utilisation |
 |:---|:---|:---|
-| Front-end | [À compléter] | Interface utilisateur |
-| Back-end | [À compléter] | Logique métier |
-| Base de données | [À compléter] | Stockage des données |
-| Outils | [À compléter] | Développement et collaboration |
+| Front-end | Gabarits Blade responsives, HTML5, CSS3/Tailwind, JavaScript. | Interface utilisateur |
+| Back-end | Laravel 13 | Logique métier |
+| Base de données | MySQL | Stockage des données |
+| Outils | Git et GitHub CLI | Développement et collaboration |
 
 
 ---
@@ -271,36 +261,15 @@ Les maquettes permettent de visualiser l'organisation des pages avant leur inté
 
 ![Maquette de la plateforme](images/maquette.png)
 
-<small>Ajouter ici les maquettes réalisées.</small>
-
 ---
 
 # 10. Réalisation et interfaces
 
-### Étapes de réalisation
-
-1. Préparation de l'environnement et de la structure du projet.
-2. Développement des interfaces et des fonctionnalités.
-3. Connexion à la base de données.
-
-### Interfaces à présenter
-
-Accueil, liste et détail des articles, profil lauréat, annuaire, espace administration.
-
-![Interface de la plateforme](images/interface-accueil.png)
-
-<small>Remplacer par une capture réelle de l'application.</small>
 
 ---
 
 # 11. Tests et difficultés
 
-| Difficulté | Solution |
-|:---|:---|
-| [À compléter] | [À compléter] |
-| [À compléter] | [À compléter] |
-
-**Tests réalisés :** [À compléter]
 
 ---
 
