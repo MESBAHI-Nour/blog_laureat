@@ -187,18 +187,39 @@ La phase d'empathie consiste à comprendre les attentes, les motivations et les 
 
 ---
 
-# 5. Définition du problème
+# 5. Définition du problème — méthode
 
-### Problèmes identifiés
+Étape **Define** du Design Thinking, appliquée aux données de l'empathie (interviews + personas) :
 
-- Perte de contact avec les lauréats après le diplôme.
-- Informations non centralisées et rarement mises à jour.
-- Difficulté pour les apprenants à trouver des contenus clairs et adaptés.
-- Peu de visibilité des lauréats auprès des recruteurs.
+1. **Regrouper** les observations par affinité (thèmes communs).
+2. **Formuler** un point de vue (POV) centré sur l'utilisateur : *« [Utilisateur] a besoin de [besoin] parce que [constat]. »*
+3. **Énoncer** le problème en question **« Comment pourrions-nous… ? »** qui ouvre l'idéation.
 
-### Problématique
+| Regroupement (affinité) | Observations issues de l'empathie |
+|:---|:---|
+| **Lecture & navigation** | Articles courts avec images, filtres (niveau, vues, âge, thème), mode sombre, historique, recommandations, commentaires — *apprenants* |
+| **Lien & suivi** | Contact perdu après le diplôme, coordonnées et CV non à jour, recherche par année/statut/entreprise — *formateurs* |
+| **Visibilité & fiabilité** | Peu de visibilité auprès des recruteurs, portfolios non vérifiés, données dispersées — *administration* |
 
-**Comment valoriser les parcours des lauréats de Solicode et maintenir le lien avec eux, tout en permettant aux apprenants, aux formateurs et aux recruteurs d'accéder facilement à des informations fiables ?**
+---
+
+# 5. Définition du problème — POV & problématique
+
+### Points de vue (POV)
+
+| POV | Besoin | Constat (empathie) |
+|:---|:---|:---|
+| **L'apprenant** a besoin de… | contenus courts, organisés et filtrables | il peine à trouver des articles clairs adaptés à son niveau |
+| **Le lauréat** a besoin de… | un espace simple pour publier son parcours | il perd tout contact avec l'école après le diplôme |
+| **Le formateur** a besoin de… | retrouver CV et coordonnées à jour | le suivi des anciens s'arrête à la remise du diplôme |
+| **Le recruteur** a besoin de… | un annuaire fiable de profils vérifiés | les données sont dispersées et rarement mises à jour |
+
+---
+
+### Problème & problématique
+
+- **Problème :** après le diplôme, le contact et les informations des lauréats se perdent, tandis que les apprenants manquent d'un accès clair à leurs expériences.
+- **Problématique :** **Comment valoriser les parcours des lauréats de Solicode et maintenir le lien avec eux, tout en permettant aux apprenants, aux formateurs et aux recruteurs d'accéder facilement à des informations fiables ?**
 
 ---
 
