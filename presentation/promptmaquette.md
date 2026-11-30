@@ -1,0 +1,2 @@
+
+Built the Solicode blog and alumni platform with article discovery and detail pages, a graduate directory/profile experience, recruiter, trainer and admin dashboards, plus sign-in and sign-up flows. The responsive preview is open; TypeScript and desktop/mobile browser checks passed. Project saved to private v0 storage. Note: the dashboards use sample data, and a shared environment blueprint could not be saved because no Vercel project is connected. You can publish and check your deployments from the top right.
