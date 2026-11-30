@@ -1,0 +1,75 @@
+flowchart LR
+    %% Acteurs
+    Visiteur["👤<br/><b>Visiteur</b>"]
+    Laureat["👤<br/><b>Lauréat</b>"]
+    Formateur["👤<br/><b>Formateur</b>"]
+    Admin["👤<br/><b>Administrateur</b>"]
+    Recruteur["👤<br/><b>Recruteur</b>"]
+
+    subgraph System ["Système — Blog des Lauréats"]
+        direction TB
+
+        subgraph Consultation ["Consultation des articles"]
+            UC_Consulter(["Consulter la liste des articles"])
+            UC_Lire(["Lire le détail d'un article"])
+            UC_Filtrer(["Filtrer : niveau, âge, vues, thème"])
+            UC_Commenter(["Commenter un article"])
+        end
+
+        subgraph Profils ["Profils et parcours"]
+            UC_ProfilLaureat(["Consulter le profil d'un lauréat"])
+            UC_Annuaire(["Consulter l'annuaire des diplômés"])
+        end
+
+        subgraph Redaction ["Rédaction — Lauréat"]
+            UC_Rediger(["Rédiger un article"])
+            UC_Publier(["Publier ou dépublier un article"])
+            UC_GererProfil(["Gérer son profil et son portfolio"])
+        end
+
+        subgraph Administration ["Administration"]
+            UC_ValiderCompte(["Valider les comptes"])
+            UC_ValiderPortfolio(["Valider les portfolios"])
+            UC_Moderer(["Modérer les articles"])
+            UC_Categories(["Gérer les catégories"])
+        end
+
+        subgraph Orientation ["Suivi et orientation"]
+            UC_Orienter(["Orienter les apprenants"])
+        end
+
+        subgraph Recrutement ["Recrutement"]
+            UC_Recruter(["Rechercher des lauréats par compétences"])
+        end
+    end
+
+    %% Visiteur
+    Visiteur --- UC_Consulter
+    Visiteur --- UC_Lire
+    Visiteur --- UC_ProfilLaureat
+    Visiteur --- UC_Commenter
+
+    %% Lauréat
+    Laureat --- UC_Consulter
+    Laureat --- UC_Rediger
+    Laureat --- UC_Publier
+    Laureat --- UC_GererProfil
+
+    %% Formateur
+    Formateur --- UC_Annuaire
+    Formateur --- UC_Orienter
+
+    %% Administrateur
+    Admin --- UC_ValiderCompte
+    Admin --- UC_ValiderPortfolio
+    Admin --- UC_Moderer
+    Admin --- UC_Categories
+
+    %% Recruteur
+    Recruteur --- UC_Annuaire
+    Recruteur --- UC_Recruter
+
+    %% Relations
+    UC_Lire -.->|«include»| UC_Consulter
+    UC_Filtrer -.->|«extend»| UC_Consulter
+    UC_Publier -.->|«include»| UC_Rediger

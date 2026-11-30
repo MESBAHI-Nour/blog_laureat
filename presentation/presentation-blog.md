@@ -2,321 +2,324 @@
 marp: true
 theme: default
 paginate: true
+size: 16:9
 
 style: |
   section {
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background: #ffffff;
     color: #1f2937;
-    padding: 60px 80px;
+    padding: 55px 75px;
+    font-size: 22px;
   }
-
-  section h1 {
-    font-size: 42px;
-    color: #0338ab;
+  section h1 { color: #0338ab; font-size: 40px; font-weight: 700; margin-bottom: 25px; }
+  section h2 { color: #2563eb; font-size: 29px; }
+  section h3 { color: #374151; font-size: 24px; }
+  section p, section li { line-height: 1.4; }
+  section strong { color: #1d4ed8; }
+  section table { width: 100%; font-size: 19px; border-collapse: collapse; }
+  section th { background: #0338ab; color: white; padding: 12px; }
+  section td { padding: 10px; border-bottom: 1px solid #dbeafe; }
+  section.plan ol { font-size: 27px; line-height: 1.6; }
+  section.plan h1 { color: #2563eb; }
+  section.lead { text-align: center; justify-content: center; }
+  section.lead h1 { font-size: 52px; color: #0338ab; margin-top: 35px; }
+  section.lead h3 { color: #64748b; font-size: 27px; }
+  section.lead img { max-height: 95px; width: auto; margin: 10px 20px; }
+  section.persona { text-align: center; }
+  section.persona h1 { margin-bottom: 0; font-size: 34px; }
+  section.persona img {
+    display: block; max-width: 92%; max-height: 520px;
+    width: auto; height: auto; margin: 10px auto; object-fit: contain;
   }
-
-  section.plan ol {
-    font-size: 28px;
-    line-height: 1.35;
-  }
-
-  section.plan h1 {
-    font-size: 42px;
-    color: #2563eb;
-  }
-
-  section.blank {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background: #111827;
-    color: white;
-  }
-
-  section.blank h1 {
-    font-size: 52px;
-    color: white;
-  }
+  section small { color: #64748b; font-size: 15px; }
+  section img { max-width: 100%; }
 ---
 
 <!-- _class: lead -->
-<style>
-img[alt="Logo OFPPT"] {
-  width: 150px;
-  height: auto;
-}
-</style>
+<!-- _paginate: false -->
 
-![Logo OFPPT](images/ofppt-logo.png) ![Logo SoliCode](images/solicode-logo.png)
+![Logo OFPPT](images/logo/ofppt-logo.png) ![Logo SoliCode](images/logo/solicode-logo.png)
 
 # Blog des Lauréats
-### Présentation Générale du Projet
 
-- **Apprenant** : DMB101
-- **Encadrant** : ES-SARRAJ Fouad
-- **Établissement** : Solicode Tanger
+### Présentation générale du projet
 
---- 
+**Apprenant :** DMB101
+
+**Encadrant :** ES-SARRAJ Fouad
+
+**Établissement :** Solicode Tanger
+
+---
 
 <!-- _class: plan -->
 
 # Plan
-  
-1.  Introduction
-2.  Contexte du projet
-3.  Méthodologie et planification
-4.  Analyse des besoins
-5. Conception
-6. Stack technique
-7. Réalisation et interfaces
-8. Conclusion
+
+1. Introduction et contexte
+2. Méthodologie et planification
+3. Analyse des besoins
+4. Conception et réalisation
+5. Conclusion
 
 ---
 
-<!-- _class: blank -->
-<!-- _paginate: false -->
+# 1. Introduction
 
-# Introduction
+Le **Blog des Lauréats** est une plateforme web destinée à valoriser les parcours des lauréats de Solicode et à maintenir le lien avec eux après la formation.
 
----
 
-# Introduction
-
-Le **Blog des Lauréats** est une plateforme web destinée à publier des articles, partager des expériences et découvrir les parcours des lauréats.
+**Objectif principal :** créer un espace numérique qui met en valeur les compétences et les réussites des lauréats.
 
 ---
 
-<!-- _class: blank -->
-<!-- _paginate: false -->
+# 2. Contexte du projet
 
-# Contexte du projet
-
----
-
-# Contexte du projet
-
-Le **Blog des Lauréats** doit répondre aux besoins de plusieurs profils : publier des articles, partager des expériences et consulter les parcours des lauréats.
+Après le diplôme, le contact entre Solicode et ses lauréats se perd, et leurs informations ne sont plus à jour. Le projet répond à ce besoin de **visibilité** et de **suivi**.
 
 | Acteur | Rôle dans le projet |
 |:---|:---|
-| **Administrateur** | Gère les utilisateurs et le contenu du blog. |
-| **Lauréat** | Partage son parcours et rédige des articles. |
-| **Visiteur** | Consulte et recherche les articles publiés. |
-| **Formateur** | Consulte les contenus et oriente les apprenants vers des articles utiles. |
-| **Recruteur** | Découvre les profils et les réalisations des lauréats. |
+| **Administrateur** | Valide les comptes et les portfolios, vérifie les lauréats Solicode. |
+| **Lauréat** | Publie des articles et présente son portfolio. |
+| **Apprenant / Visiteur** | Consulte, recherche et filtre les articles et les profils. |
+| **Formateur** | Suit le parcours professionnel des lauréats. |
+| **Recruteur** | Recherche et filtre les lauréats selon leurs compétences. |
 
-[Diagramme de contexte](diagramdecontext.mmd)
 
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Méthodologie de travail
 
 ---
 
-# Méthodologie de travail
+# Diagramme de contexte
+
+
+![width:850px](diagrammes/diagramme-contexte.png)
+
+
+---
+
+
+# 3. Méthodologie de travail
 
 | Approche | Rôle dans le projet |
-|---|---|
+|:---|:---|
 | **Design Thinking** | Comprendre les utilisateurs : empathie, problème, idéation |
-| **Scrum** | Organiser le travail en sprints, backlog priorisé |
+| **Scrum** | Organiser le développement en sprints avec un Product Backlog. |
 
-**Solution :** identifier les acteurs, comprendre besoins et difficultés, puis transformer les besoins en éléments priorisés.
+### Démarche adoptée
+
+1. Comprendre les utilisateurs et leurs attentes.
+2. Identifier les problèmes rencontrés.
+3. Proposer des solutions adaptées.
+4. Prioriser les fonctionnalités.
+5. Organiser et suivre le développement.
 
 ---
 
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Planification
-
----
-
-# Planification
+# Planification du projet
 
 | Phase | Contenu | Période |
-|---|---|---|
-| Sprint 0 | Empathie, problème, idéation, Product Backlog | 2 semaines |
-| Sprint 1 | [...] | [...] |
-| Sprint 2 | [...] | [...] |
+|:---|:---|:---|
+| **Sprint 0** | Empathie, problème, idéation, Product Backlog. | 2 semaines|
+| **Sprint 1** | [À compléter selon le planning réel.] | [À préciser] |
+| **Sprint 2** | [À compléter selon le planning réel.] | [À préciser] |
+
 
 ---
 
-<!-- _class: blank -->
+# 4. Empathie : sources
+
+La phase d'empathie consiste à comprendre les attentes, les motivations et les difficultés des utilisateurs.
+
+| Profil | Rôle |
+|:---|:---|
+| Formateurs | Suivi des lauréats et insertion professionnelle |
+| Administration | Fonctionnalités, validation et confidentialité |
+| Apprenants | Besoins de lecture et de navigation |
+
+<small>Persona recruteur : hypothèse basée sur l'interview de l'administration. Persona lauréat : aucune interview directe dans les sources, à confirmer.</small>
+
+---
+
+<!-- _class: persona -->
+
+# Persona : l'apprenant / visiteur
+
+![Persona visiteur](images/persona/Persona-visiteur.png)
+
+
+---
+
+<!-- _class: persona -->
+
+# Persona : le lauréat
+
+![Persona lauréat](images/persona/persona-laureat.png)
+
+---
+
+<!-- _class: persona -->
+
+# Persona : le formateur
+
+![Persona formateur](images/persona/persona-formateur.png)
+
+---
+
+<!-- _class: persona -->
+
+# Persona : le recruteur (hypothèse)
+
+![Persona recruteur](images/persona/persona-recruteur.png)
+
+---
+
+<!-- _class: persona -->
+
+# Persona : l'administrateur
+
+![Persona administrateur](images/persona/persona-admin.png)
+
+
+
+---
+
+# Synthèse des besoins par acteur
+
+| Acteur | Besoins principaux |
+|:---|:---|
+| **Apprenant** | Interface moderne, articles courts, filtres (niveau, vues, date), historique, mode sombre, commentaires, recommandations. |
+| **Formateur** | Suivre où travaillent les lauréats, recherche par année, statut et entreprise, retrouver CV et contacts. |
+| **Administrateur** | Valider comptes et portfolios, vérifier les lauréats Solicode. |
+| **Recruteur** | Annuaire des lauréats avec compétences, filtres, portfolios. |
+
+---
+
+# 5. Définition du problème
+
+### Problèmes identifiés
+
+- Perte de contact avec les lauréats après le diplôme.
+- Informations non centralisées et rarement mises à jour.
+- Difficulté pour les apprenants à trouver des contenus clairs et adaptés.
+- Peu de visibilité des lauréats auprès des recruteurs.
+
+### Problématique
+
+**Comment valoriser les parcours des lauréats de Solicode et maintenir le lien avec eux, tout en permettant aux apprenants, aux formateurs et aux recruteurs d'accéder facilement à des informations fiables ?**
+
+---
+
+# 6. Idéation
+
+| Besoin | Solution envisagée |
+|:---|:---|
+| Partager les expériences | Espace de publication d'articles. |
+| Présenter les lauréats | Profils personnalisés avec portfolio. |
+| Retrouver les lauréats | Annuaire avec filtres (année, entreprise, compétences). |
+| Faciliter la lecture | Articles courts, catégories, niveaux, historique, mode sombre. |
+| Fiabiliser les données | Validation des comptes et des portfolios par l'administration. |
+| Mettre en relation | Comptes recruteurs avec filtres de recherche. |
+
+**Résultat attendu :** une liste de fonctionnalités à prioriser dans le Product Backlog.
+
+---
+
+# 7. Diagramme de cas d'utilisation
+
+Il représente les interactions entre les acteurs et les fonctionnalités du système.
+
+
+[Diagramme de cas d'utilisation](diagrammes/diagramdecasusage.mmd)
+<small>À compléter avec le diagramme UML définitif.</small>
+
+---
+
+# Architecture fonctionnelle
+
+1. **Espace public :** consultation des articles et des profils.
+2. **Espace lauréat :** gestion du profil, du portfolio et des articles.
+3. **Espace recruteur :** annuaire et filtres de recherche.
+4. **Espace formateur :** suivi du parcours des lauréats.
+5. **Espace administration :** validation des comptes et des portfolios, modération.
+
+<small>Architecture proposée, à confirmer selon les fonctionnalités réellement développées.</small>
+
+---
+
+
+
+# 8. Stack technique
+
+| Couche | Technologie | Utilisation |
+|:---|:---|:---|
+| Front-end | [À compléter] | Interface utilisateur |
+| Back-end | [À compléter] | Logique métier |
+| Base de données | [À compléter] | Stockage des données |
+| Outils | [À compléter] | Développement et collaboration |
+
+
+---
+
+# 9. Maquettes
+
+Les maquettes permettent de visualiser l'organisation des pages avant leur intégration.
+
+- Définir la structure des interfaces.
+- Garantir la cohérence entre les pages.
+- Améliorer l'expérience utilisateur.
+
+![Maquette de la plateforme](images/maquette.png)
+
+<small>Ajouter ici les maquettes réalisées.</small>
+
+---
+
+# 10. Réalisation et interfaces
+
+### Étapes de réalisation
+
+1. Préparation de l'environnement et de la structure du projet.
+2. Développement des interfaces et des fonctionnalités.
+3. Connexion à la base de données.
+
+### Interfaces à présenter
+
+Accueil, liste et détail des articles, profil lauréat, annuaire, espace administration.
+
+![Interface de la plateforme](images/interface-accueil.png)
+
+<small>Remplacer par une capture réelle de l'application.</small>
+
+---
+
+# 11. Tests et difficultés
+
+| Difficulté | Solution |
+|:---|:---|
+| [À compléter] | [À compléter] |
+| [À compléter] | [À compléter] |
+
+**Tests réalisés :** [À compléter]
+
+---
+
+# 12. Conclusion
+
+Le **Blog des Lauréats** vise à valoriser les parcours des lauréats de Solicode et à maintenir le lien avec eux.
+
+- Les besoins des apprenants, des formateurs et de l'administration ont été recueillis.
+- Une solution adaptée a été conçue et le développement organisé en sprints.
+
+
+
+---
+
+<!-- _class: lead -->
 <!-- _paginate: false -->
 
-# Empathie
+# Merci pour votre attention !
 
----
+### Avez-vous des questions ?
 
-# Empathie
-
-## Démarche — Comprendre les utilisateurs
-
-Les besoins ont été recueillis lors des interviews du **13/11/2026**.
-
-- Les besoins sont regroupés en profils types selon les attentes exprimées.
-- Les rôles exacts des personnes interviewées ne sont pas précisés dans le fichier.
-- Les profils Formateur et Recruteur sont des hypothèses à valider.
-
-<small>Source : fichier « persona.md », interviews réalisées le 13/11/2026.</small>
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Persona visiteur
-
----
-
-![center w:950px](images/Persona-visiteur.png)
-
-<style>
-img[alt~="center"] {
-  display: block;
-  margin: 10px auto;
-}
-</style>
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Persona Le lauréat
-
----
-
-![center w:950px](images/persona-laureat.png)
-
-<style>
-img[alt~="center"] {
-  display: block;
-  margin: 10px auto;
-}
-</style>
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Persona Formateur
-
----
-
-![persona formateur](images/persona-formateur.png)
-
-
----
-
-## Persona complémentaire — Le recruteur
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Définition du problème
-
----
-
-# Définition du problème
-
-contenu ici.
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Idéation
-
----
-
-# Idéation
-
-contenu ici.
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Diagramme de cas d’utilisation
-
----
-
-# Diagramme de cas d’utilisation
-
-contenu ici.
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Stack technique
-
----
-
-# Stack technique
-
-contenu ici.
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Maquettes
-
----
-
-# Maquettes
-
-contenu ici.
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Réalisation
-
----
-
-# Réalisation
-
-contenu ici.
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Interfaces
-
----
-
-# Interfaces
-
-contenu ici.
-
----
-
-<!-- _class: blank -->
-<!-- _paginate: false -->
-
-# Conclusion
-
----
-
-# Conclusion
-
-contenu ici.
+**Blog des Lauréats : Solicode Tanger**
